@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #2d0a4e;
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Hide default cursor on desktop so the custom DeerCursor shows */
+  @media (pointer: fine) {
+    *, *::before, *::after {
+      cursor: none !important;
+    }
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #2d0a4e;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #FBBC05;
+    border-radius: 3px;
+  }
+}
+
+@layer utilities {
+
+  /* Remove gradient text utilities — use solid GDG colors only */
+  .text-gdg-yellow-solid {
+    color: #FBBC05;
+  }
+
+  .glow-blue {
+    box-shadow: 0 0 20px rgba(66, 133, 244, 0.4), 0 0 40px rgba(66, 133, 244, 0.2);
+  }
+
+  .glow-yellow {
+    box-shadow: 0 0 20px rgba(251, 188, 5, 0.4), 0 0 40px rgba(251, 188, 5, 0.2);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(180, 60, 220, 0.4), 0 0 40px rgba(180, 60, 220, 0.2);
+  }
+
+  /* Circuit board grid — matches reference image */
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(251, 188, 5, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(251, 188, 5, 0.06) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  .card-glass {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .card-glass-hover {
+    transition: all 0.3s ease;
+  }
+
+  .card-glass-hover:hover {
+    background: rgba(251, 188, 5, 0.06);
+    border-color: rgba(251, 188, 5, 0.25);
+    transform: translateY(-4px);
+  }
+}
