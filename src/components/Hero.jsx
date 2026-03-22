@@ -460,7 +460,7 @@ export default function Hero() {
         </div>
         <div className="flex items-center gap-1.5">
           <MapPin size={14} className="text-gdg-red" />
-          <span>IGDTUW, Delhi</span>
+          <span>IIT x IGDTUW, Delhi</span>
         </div>
       </motion.div>
 
@@ -479,7 +479,7 @@ export default function Hero() {
           whileHover={{ scale: 1.05, y: -2 }}
           whileTap={{ scale: 0.98 }}
         >
-          🚀 Register Now - Submit by 4th April
+          🚀 Register Now - Deadline 1 April
         </motion.a>
         <motion.a
           href="#tracks"

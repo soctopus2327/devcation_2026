@@ -65,9 +65,10 @@ export default function Sponsors() {
           subtitle="Industry leaders powering Devcation Delhi 2026."
         />
 
-        <TierRow label="Platinum" sponsors={SPONSORS.platinum} size="lg" accentColor="#C0C0C0" />
-        <TierRow label="Gold" sponsors={SPONSORS.gold} size="md" accentColor="#FBBC05" />
-        <TierRow label="Silver" sponsors={SPONSORS.silver} size="sm" accentColor="#9CA3AF" />
+        <TierRow label="Track Sponsors" sponsors={SPONSORS.Track_Sponsors} size="lg" accentColor="#FBBC05" />
+        <TierRow label="Organising Partner" sponsors={SPONSORS.Organising_Partner} size="md" accentColor="#d34970" />
+        <TierRow label="Platform Partner" sponsors={SPONSORS.Platform_Partner} size="sm" accentColor="#9CA3AF" />
+        {/* <TierRow label="Beverage Partner" sponsors={SPONSORS.silver} size="sm" accentColor="#9CA3AF" /> */}
 
         <motion.div
           initial={{ opacity: 0 }}

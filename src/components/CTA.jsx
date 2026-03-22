@@ -63,7 +63,7 @@ export default function CTA() {
           <div className="flex items-center justify-center gap-2 text-sm text-white/30 mb-10 font-mono">
             <span>{EVENT.date}</span>
             <span>·</span>
-            <span>IGDTUW, Delhi</span>
+            <span>IIT, Delhi</span>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -75,7 +75,7 @@ export default function CTA() {
               whileTap={{ scale: 0.97 }}
               className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-xl bg-gdg-yellow text-black font-bold text-lg glow-yellow transition-all duration-200 hover:bg-yellow-400"
             >
-              Register on Devfolio
+              Register on Unstop
               <ArrowRight size={20} />
             </motion.a>
 

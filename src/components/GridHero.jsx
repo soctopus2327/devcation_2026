@@ -309,15 +309,15 @@ export default function GridHero() {
         >
           <div className="flex items-center gap-2">
             <Calendar size={16} className="text-gdg-blue" />
-            <span className="font-medium">April 4–6, 2026</span>
+            <span className="font-medium">April 12, 2026</span>
           </div>
           <div className="flex items-center gap-2">
             <MapPin size={16} className="text-gdg-red" />
-            <span className="font-medium">IGDTUW, Delhi</span>
+            <span className="font-medium">IIT x IGDTUW, Delhi</span>
           </div>
           <div className="flex items-center gap-2">
             <Trophy size={16} className="text-gdg-yellow" />
-            <span className="font-medium">₹1,00,000+ Prize Pool</span>
+            <span className="font-medium">₹1,50,000+ Prize Pool</span>
           </div>
         </motion.div>
 
@@ -338,7 +338,7 @@ export default function GridHero() {
             }}
             whileTap={{ scale: 0.98 }}
           >
-            REGISTRATION BEGINS SOON!
+            REGISTRATIONS STARTED!
           </motion.a>
         </motion.div>
       </div>

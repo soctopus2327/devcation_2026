@@ -18,15 +18,15 @@ export default function App() {
 
   return (
     <>
-      {!loaded && <LoadingScreen onComplete={() => setLoaded(true)} />}
+      {/* {!loaded && <LoadingScreen onComplete={() => setLoaded(true)} />}
 
       <div
         className="relative min-h-screen bg-dark-700 overflow-x-hidden"
         style={{
           opacity: loaded ? 1 : 0,
           transition: 'opacity 0.6s ease',
-        }}
-      >
+        }} */}
+      {/* > */}
         <div className="relative z-10">
           <Navbar />
           <main>
@@ -35,7 +35,7 @@ export default function App() {
             <Prizes />
             <Timeline />
             <Sponsors />
-            <Testimonials />
+            {/* <Testimonials /> */}
             <CTA />
           </main>
           <Footer />
@@ -43,7 +43,7 @@ export default function App() {
         <DeerAssistant />
         <DeerCursor />
         <DeerGuide />
-      </div>
+      {/* </div> */}
     </>
   )
 }

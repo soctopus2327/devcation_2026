@@ -1,12 +1,12 @@
 import React from 'react'
-import { Github, Twitter, Instagram, Linkedin } from 'lucide-react'
+import { Github, MessageCircleCode, Instagram, Linkedin } from 'lucide-react'
 import { EVENT } from '../data/content'
 
 const SOCIALS = [
-  { icon: Twitter, href: 'https://twitter.com/gdscigdtuw', label: 'Twitter' },
-  { icon: Instagram, href: 'https://instagram.com/gdscigdtuw', label: 'Instagram' },
-  { icon: Linkedin, href: 'https://linkedin.com/company/gdscigdtuw', label: 'LinkedIn' },
-  { icon: Github, href: 'https://github.com/gdscigdtuw', label: 'GitHub' },
+  { icon: MessageCircleCode, href: 'https://discord.gg/ZbAT5Wnfac', label: 'Discord' },
+  { icon: Instagram, href: 'https://www.instagram.com/gdg_igdtuw/', label: 'Instagram' },
+  { icon: Linkedin, href: 'https://www.linkedin.com/company/dscigdtuw/posts/?feedView=all', label: 'LinkedIn' },
+  { icon: Github, href: 'https://github.com/GDG-IGDTUW', label: 'GitHub' },
 ]
 
 const GDG_COLORS = ['#4285F4', '#EA4335', '#FBBC05', '#34A853']
@@ -57,7 +57,7 @@ export default function Footer() {
         <div className="mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/25">
           <span>© 2026 GDG on Campus IGDTUW. All rights reserved.</span>
           <span className="font-mono">
-            Built with ❤️ by IGDTUW students
+            Built with ❤️ by anushkayadav0901 & soctopus2327
           </span>
         </div>
       </div>
