@@ -61,7 +61,7 @@ export const PRIZES = [
     place: '2nd',
     label: 'Runner Up - Hack\'n\'Solve',
     amount: '12,000',
-    perks: ['Trophy + Certificate', 'Swag Kit', 'Goodies'],
+    perks: ['Certificate', 'Swag Kit', 'Goodies'],
     color: '#C0C0C0',
     glow: 'rgba(192, 192, 192, 0.3)',
     size: 'medium',
@@ -94,7 +94,7 @@ export const PRIZES = [
     size: 'small',
   },
   {
-    place: '★',
+    place: '1st',
     label: 'Best Sustainable Development Track Prize',
     amount: '6,000',
     perks: ['Certificate', 'Swag Kit', 'Goodies'],
@@ -103,7 +103,7 @@ export const PRIZES = [
     size: 'small',
   },
   {
-    place: '★',
+    place: '1st',
     label: 'Best Duality Track Prize',
     amount: '6,000',
     perks: ['Certificate', 'Swag Kit', 'Goodies'],
@@ -123,17 +123,17 @@ export const TIMELINE = [
 
 export const SPONSORS = {
   Track_Sponsors: [
-    { name: 'TigerGraph', logo: 'T', color: '#f4a142' },
-    { name: 'Duality', logo: 'D', color: '#6e40c9' },
+    { name: 'TigerGraph', logo: '/tigergraph-logo.jpg', color: '#f4a142' },
+    { name: 'Duality', logo: '/duality-logo.jpg', color: '#6e40c9' },
   ],
   Organising_Partner: [
-    { name: 'Rotaract', logo: 'R', color: '#ff378a' },
+    { name: 'Rotaract', logo: '/rotaract-logo.jpg', color: '#ff378a' },
   ],
   Platform_Partner: [
-    { name: 'Unstop', logo: 'U', color: '#ffffff' },
+    { name: 'Unstop', logo: '/unstop-logo.jpg', color: '#ffffff' },
   ],
   Beverage_Partner: [
-    {name: 'RedBull', logo: 'R', color: '#ffffff'}
+    {name: 'RedBull', logo: '/redbull-logo.jpg', color: '#ffffff'}
   ]
 }
 

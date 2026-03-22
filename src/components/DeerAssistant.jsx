@@ -64,8 +64,7 @@ function DeerIcon({ size = 28 }) {
   )
 }
 
-export default function DeerAssistant() {
-  const [isOpen, setIsOpen] = useState(false)
+export default function DeerAssistant({ isOpen = false, onClose = () => {}, onOpen = () => {} }) {
   const [messages, setMessages] = useState([
     { role: 'bot', text: 'Hey there! 🦌 I\'m the Deer Assistant. Ask me anything about Devcation Delhi 2026!' },
   ])
@@ -124,7 +123,13 @@ export default function DeerAssistant() {
         </span>
         <motion.button
           id="deer-assistant-toggle"
-          onClick={() => setIsOpen(!isOpen)}
+          onClick={() => {
+            if (isOpen) {
+              onClose()
+            } else {
+              onOpen()
+            }
+          }}
           className="w-14 h-14 rounded-full flex items-center justify-center shadow-lg cursor-pointer border border-yellow-500/30"
           style={{ background: 'linear-gradient(135deg, #2d0a4e 0%, #1a0530 100%)' }}
           whileHover={{ scale: 1.1 }}
@@ -183,7 +188,7 @@ export default function DeerAssistant() {
                     {msg.link && (
                       <a
                         href={msg.link.href}
-                        onClick={() => setIsOpen(false)}
+                        onClick={() => onClose()}
                         className="block mt-2 text-yellow-400 hover:text-yellow-300 text-xs font-medium transition-colors"
                       >
                         {msg.link.label}

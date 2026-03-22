@@ -14,6 +14,7 @@ import DeerGuide from './components/DeerGuide'
 import Footer from './components/Footer'
 
 export default function App() {
+  const [deerAssistantOpen, setDeerAssistantOpen] = useState(false)
   // const [loaded, setLoaded] = useState(false)
 
   return (
@@ -28,7 +29,7 @@ export default function App() {
         }} */}
       {/* > */}
         <div className="relative z-10">
-          <Navbar />
+          <Navbar onFaqClick={() => setDeerAssistantOpen(true)} />
           <main>
             <GridHero />
             <Tracks />
@@ -40,7 +41,11 @@ export default function App() {
           </main>
           <Footer />
         </div>
-        <DeerAssistant />
+        <DeerAssistant 
+          isOpen={deerAssistantOpen} 
+          onClose={() => setDeerAssistantOpen(false)}
+          onOpen={() => setDeerAssistantOpen(true)}
+        />
         <DeerCursor />
         <DeerGuide />
       {/* </div> */}

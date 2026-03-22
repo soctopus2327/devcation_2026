@@ -16,7 +16,8 @@ export default function Timeline() {
       {/* ── Video background ──────────────────────────────────────────── */}
       <video
         className="absolute inset-0 w-full h-full object-cover"
-        src="/cloud-bg.mp4"
+        // src="/cloud-bg.mp4 "
+        src="/Futuristic_Cloud_Parallax_Animation.mp4"
         autoPlay
         loop
         muted

@@ -69,7 +69,7 @@ export default function FAQ() {
           className="text-center text-white/30 text-sm mt-8"
         >
           Still have questions?{' '}
-          <a href="mailto:gdsc@igdtuw.ac.in" className="text-gdg-blue hover:underline">
+          <a href="mailto:dscigdtuw@gmail.com" className="text-gdg-blue hover:underline">
             Reach out to us
           </a>
         </motion.p>

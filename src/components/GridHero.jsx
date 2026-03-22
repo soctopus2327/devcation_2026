@@ -312,7 +312,7 @@ export default function GridHero() {
           </div>
           <div className="flex items-center gap-2">
             <MapPin size={16} className="text-gdg-red" />
-            <span className="font-medium">IIT x IGDTUW, Delhi</span>
+            <span className="font-medium">GDG IGDTUW x IITD, Delhi</span>
           </div>
           <div className="flex items-center gap-2">
             <Trophy size={16} className="text-gdg-yellow" />

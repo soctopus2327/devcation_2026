@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { label: 'FAQ', href: '#faq' },
 ]
 
-export default function Navbar() {
+export default function Navbar({ onFaqClick }) {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
 
@@ -46,13 +46,23 @@ export default function Navbar() {
           {/* Desktop links */}
           <div className="hidden md:flex items-center gap-6">
             {NAV_LINKS.map(link => (
-              <a
-                key={link.label}
-                href={link.href}
-                className="text-sm text-white/60 hover:text-white transition-colors duration-200 font-medium"
-              >
-                {link.label}
-              </a>
+              link.label === 'FAQ' ? (
+                <button
+                  key={link.label}
+                  onClick={onFaqClick}
+                  className="text-sm text-white/60 hover:text-white transition-colors duration-200 font-medium cursor-pointer"
+                >
+                  {link.label}
+                </button>
+              ) : (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  className="text-sm text-white/60 hover:text-white transition-colors duration-200 font-medium"
+                >
+                  {link.label}
+                </a>
+              )
             ))}
           </div>
 
@@ -90,14 +100,27 @@ export default function Navbar() {
           >
             <div className="px-4 py-4 flex flex-col gap-3">
               {NAV_LINKS.map(link => (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  className="text-white/70 hover:text-white py-2 text-sm font-medium transition-colors"
-                >
-                  {link.label}
-                </a>
+                link.label === 'FAQ' ? (
+                  <button
+                    key={link.label}
+                    onClick={() => {
+                      onFaqClick()
+                      setOpen(false)
+                    }}
+                    className="text-white/70 hover:text-white py-2 text-sm font-medium transition-colors text-left cursor-pointer"
+                  >
+                    {link.label}
+                  </button>
+                ) : (
+                  <a
+                    key={link.label}
+                    href={link.href}
+                    onClick={() => setOpen(false)}
+                    className="text-white/70 hover:text-white py-2 text-sm font-medium transition-colors"
+                  >
+                    {link.label}
+                  </a>
+                )
               ))}
               <a
                 href={EVENT.registrationLink}

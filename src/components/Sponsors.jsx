@@ -3,29 +3,27 @@ import { motion } from 'framer-motion'
 import SectionWrapper, { SectionHeader } from './SectionWrapper'
 import { SPONSORS } from '../data/content'
 
-function SponsorLogo({ sponsor, size = 'md' }) {
-  const sizes = { sm: 'w-20 h-12', md: 'w-28 h-16', lg: 'w-36 h-20' }
-  const textSizes = { sm: 'text-xs', md: 'text-sm', lg: 'text-base' }
-
+function SponsorLogo({ sponsor }) {
   return (
     <motion.div
       whileHover={{ scale: 1.05, y: -2 }}
-      className={`${sizes[size]} card-glass rounded-xl flex items-center justify-center border border-white/5 hover:border-white/15 transition-all duration-300 cursor-default`}
+      className="w-40 h-32 card-glass rounded-xl flex items-center justify-center border border-white/5 hover:border-white/15 transition-all duration-300 cursor-default"
+      style={{ background: 'rgba(255, 255, 255, 0.03)' }}
     >
-      <div className="text-center">
-        <div
-          className={`font-black ${textSizes[size]} font-mono`}
-          style={{ color: sponsor.color }}
-        >
-          {sponsor.logo}
-        </div>
-        <div className="text-white/40 text-xs mt-0.5">{sponsor.name}</div>
+      <div className="text-center w-full h-full flex flex-col items-center justify-between p-3">
+        <img 
+          src={sponsor.logo} 
+          alt={sponsor.name}
+          className="w-full h-20 object-contain"
+          style={{ filter: 'brightness(0.95)' }}
+        />
+        <div className="text-white/40 text-xs">{sponsor.name}</div>
       </div>
     </motion.div>
   )
 }
 
-function TierRow({ label, sponsors, size, accentColor }) {
+function TierRow({ label, sponsors, accentColor }) {
   return (
     <div className="mb-10">
       <div className="flex items-center gap-3 mb-5 justify-center">
@@ -47,7 +45,7 @@ function TierRow({ label, sponsors, size, accentColor }) {
             viewport={{ once: true }}
             transition={{ delay: i * 0.08 }}
           >
-            <SponsorLogo sponsor={s} size={size} />
+            <SponsorLogo sponsor={s} />
           </motion.div>
         ))}
       </div>
@@ -65,9 +63,9 @@ export default function Sponsors() {
           subtitle="Industry leaders powering Devcation Delhi 2026."
         />
 
-        <TierRow label="Track Sponsors" sponsors={SPONSORS.Track_Sponsors} size="lg" accentColor="#FBBC05" />
-        <TierRow label="Organising Partner" sponsors={SPONSORS.Organising_Partner} size="md" accentColor="#d34970" />
-        <TierRow label="Platform Partner" sponsors={SPONSORS.Platform_Partner} size="sm" accentColor="#9CA3AF" />
+        <TierRow label="Track Sponsors" sponsors={SPONSORS.Track_Sponsors} accentColor="#FBBC05" />
+        <TierRow label="Organising Partner" sponsors={SPONSORS.Organising_Partner} accentColor="#d34970" />
+        <TierRow label="Platform Partner" sponsors={SPONSORS.Platform_Partner} accentColor="#9CA3AF" />
         {/* <TierRow label="Beverage Partner" sponsors={SPONSORS.silver} size="sm" accentColor="#9CA3AF" /> */}
 
         <motion.div

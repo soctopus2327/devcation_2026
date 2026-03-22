@@ -56,14 +56,14 @@ export default function CTA() {
           </h2>
 
           <p className="text-white/50 text-lg mb-4 max-w-xl mx-auto">
-            Join 500+ developers, designers, and innovators at Devcation Delhi 2026.
-            36 hours. 4 tracks. Unlimited possibilities.
+            Join 2000+ developers, designers, and innovators at Devcation Delhi 2026.
+            Innovative Ideas. 4 tracks. Unlimited possibilities.
           </p>
 
           <div className="flex items-center justify-center gap-2 text-sm text-white/30 mb-10 font-mono">
             <span>{EVENT.date}</span>
             <span>·</span>
-            <span>IIT, Delhi</span>
+            <span>GDG IGDTUW x IITD, Delhi</span>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -80,7 +80,7 @@ export default function CTA() {
             </motion.a>
 
             <motion.a
-              href="mailto:gdsc@igdtuw.ac.in"
+              href="mailto:dscigdtuw@gmail.com"
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.97 }}
               className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-xl card-glass border border-white/10 text-white font-semibold text-lg hover:border-gdg-blue/40 transition-all duration-200"
