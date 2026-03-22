@@ -137,32 +137,32 @@ export const SPONSORS = {
   ]
 }
 
-// export const TESTIMONIALS = [
-//   {
-//     name: 'Priya Sharma',
-//     role: 'SDE @ Google',
-//     year: 'Devcation \'24 Winner',
-//     quote: 'Devcation was the launchpad for my career. The mentors were incredible and the energy was unmatched. Built my first production-grade app here.',
-//     avatar: 'PS',
-//     color: '#4285F4',
-//   },
-//   {
-//     name: 'Ananya Gupta',
-//     role: 'Founder, HealthAI',
-//     year: 'Devcation \'23 Winner',
-//     quote: 'The connections I made at Devcation led to my startup getting its first seed funding. This hackathon is genuinely life-changing.',
-//     avatar: 'AG',
-//     color: '#34A853',
-//   },
-//   {
-//     name: 'Riya Verma',
-//     role: 'ML Engineer @ Microsoft',
-//     year: 'Devcation \'24 Finalist',
-//     quote: 'Best hackathon experience in Delhi. The problem statements were real, the judges were fair, and the vibe was electric.',
-//     avatar: 'RV',
-//     color: '#EA4335',
-//   },
-// ]
+export const TESTIMONIALS = [
+  {
+    name: 'Priya Sharma',
+    role: 'SDE @ Google',
+    year: 'Devcation \'24 Winner',
+    quote: 'Devcation was the launchpad for my career. The mentors were incredible and the energy was unmatched. Built my first production-grade app here.',
+    avatar: 'PS',
+    color: '#4285F4',
+  },
+  {
+    name: 'Ananya Gupta',
+    role: 'Founder, HealthAI',
+    year: 'Devcation \'23 Winner',
+    quote: 'The connections I made at Devcation led to my startup getting its first seed funding. This hackathon is genuinely life-changing.',
+    avatar: 'AG',
+    color: '#34A853',
+  },
+  {
+    name: 'Riya Verma',
+    role: 'ML Engineer @ Microsoft',
+    year: 'Devcation \'24 Finalist',
+    quote: 'Best hackathon experience in Delhi. The problem statements were real, the judges were fair, and the vibe was electric.',
+    avatar: 'RV',
+    color: '#EA4335',
+  },
+]
 
 export const FAQS = [
   {

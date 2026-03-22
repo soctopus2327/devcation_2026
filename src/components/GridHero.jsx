@@ -168,9 +168,8 @@ export default function GridHero() {
               animate={{ 
                 opacity: 1, 
                 scale: 1, 
-                y: 0,
-                x: parallaxX * (element.type === 'deer' ? 0.5 : 0.3),
                 y: parallaxY * (element.type === 'deer' ? 0.5 : 0.3),
+                x: parallaxX * (element.type === 'deer' ? 0.5 : 0.3),
               }}
               transition={{ 
                 delay: element.delay, 
