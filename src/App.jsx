@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import LoadingScreen from './components/LoadingScreen'
+// import LoadingScreen from './components/LoadingScreen'
 import Navbar from './components/Navbar'
 import GridHero from './components/GridHero'
 import Tracks from './components/Tracks'
@@ -14,7 +14,7 @@ import DeerGuide from './components/DeerGuide'
 import Footer from './components/Footer'
 
 export default function App() {
-  const [loaded, setLoaded] = useState(false)
+  // const [loaded, setLoaded] = useState(false)
 
   return (
     <>
