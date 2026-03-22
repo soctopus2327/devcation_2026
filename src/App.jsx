@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 // import LoadingScreen from './components/LoadingScreen'
 import Navbar from './components/Navbar'
 import GridHero from './components/GridHero'
@@ -43,6 +44,7 @@ export default function App() {
         <DeerAssistant />
         <DeerCursor />
         <DeerGuide />
+        <Analytics />
       {/* </div> */}
     </>
   )
