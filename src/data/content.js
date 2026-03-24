@@ -78,7 +78,7 @@ export const PRIZES = [
   {
     place: '1st',
     label: 'Best TigerGraph Track Prize',
-    amount: '20,000',
+    amount: '24,000',
     perks: ['Certificate', 'Swag Kit', 'Goodies'],
     color: '#f48642',
     glow: 'rgba(66, 133, 244, 0.3)',
@@ -87,7 +87,7 @@ export const PRIZES = [
   {
     place: '2nd',
     label: 'Runner Up TigerGraph Track Prize',
-    amount: '10,000',
+    amount: '12,000',
     perks: ['Certificate', 'Swag Kit', 'Goodies'],
     color: '#f48642',
     glow: 'rgba(66, 133, 244, 0.3)',
