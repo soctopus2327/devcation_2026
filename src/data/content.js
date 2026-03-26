@@ -20,15 +20,15 @@ export const TRACKS = [
     icon: '🚀',
     title: 'TigerGraph Track (Premium Track)',
     color: '#FBBC05',
-    description: 'Got a wild idea that doesn\'t fit a box? Build anything that pushes the boundaries of technology.',
+    description: 'A track where participants build solutions using TigerGraph Database, and related technologies, competing for exclusive cash prizes.',
     tags: ['MCP', 'AI', 'GraphDB'],
   },
    {
     id: 2,
     icon: '👩‍💻',
-    title: 'Open Innovation',
+    title: 'Hack\'n\'Solve (Open Innovation)',
     color: '#EA4335',
-    description: 'Solve real-world challenges across domains like FinTech, HealthTech, AI, Web3, and more, with three winning teams (1st, 2nd, and 3rd place)',
+    description: 'Solve real-world challenges across domains like FinTech, HealthTech, AI, Web3, and more, with three winning teams (1st, 2nd, and 3rd place). Invites all types of projects including hardware!',
     tags: ['Web3', 'FinTech', 'HealthTech'],
   },
   {
@@ -44,7 +44,7 @@ export const TRACKS = [
     icon: '🧠',
     title: 'Duality Track',
     color: '#4285F4',
-    description: 'Encouraging interdisciplinary and innovative tech approaches.',
+    description: 'Participants will train a model using annotated images of a desert environment, then test that model on a novel, but still desert, environment. All the data is generated from Duality AI’s digital twin simulation platform, Falcon.',
     tags: ['Interdisciplinary', 'AI/ML', 'Innovative'],
   },
 ]
