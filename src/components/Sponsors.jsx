@@ -64,7 +64,7 @@ export default function Sponsors() {
         />
 
         <TierRow label="Track Sponsors" sponsors={SPONSORS.Track_Sponsors} accentColor="#FBBC05" />
-        <TierRow label="Organising Partner" sponsors={SPONSORS.Organising_Partner} accentColor="#d34970" />
+        <TierRow label="Organising Partners" sponsors={SPONSORS.Organising_Partner} accentColor="#d34970" />
         <TierRow label="Platform Partner" sponsors={SPONSORS.Platform_Partner} accentColor="#9CA3AF" />
         {/* <TierRow label="Beverage Partner" sponsors={SPONSORS.silver} size="sm" accentColor="#9CA3AF" /> */}
 

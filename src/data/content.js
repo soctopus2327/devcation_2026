@@ -1,3 +1,5 @@
+import { color } from "framer-motion"
+
 export const EVENT = {
   name: 'Devcation Delhi',
   year: '2026',
@@ -127,7 +129,9 @@ export const SPONSORS = {
     { name: 'Duality', logo: '/duality-logo.jpg', color: '#6e40c9' },
   ],
   Organising_Partner: [
-    { name: 'Rotaract', logo: '/rotaract-logo.jpg', color: '#ff378a' },
+    {name: 'GDG IIT Delhi', logo: './iitd-logo.png', color:'#ff378a'},
+    { name: 'Rotaract', logo: '/rotaract-logo.png', color: '#ff378a' },
+    {name: 'Genesis', logo: './genesis-logo.png', color:'#ff378a'},
   ],
   Platform_Partner: [
     { name: 'Unstop', logo: '/unstop-logo.jpg', color: '#ffffff' },

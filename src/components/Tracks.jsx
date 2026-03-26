@@ -44,6 +44,22 @@ export default function Tracks() {
               <h3 className="text-lg font-bold text-white mb-3 leading-tight">{track.title}</h3>
               <p className="text-white/50 text-sm leading-relaxed mb-5">{track.description}</p>
 
+              {/* Resources button (TigerGraph and Duality only) */}
+              {(track.title.includes('TigerGraph') || track.title.includes('Duality')) && (
+                <a
+                  href={
+                    track.title.includes('TigerGraph')
+                      ? 'https://alluring-beryllium-491.notion.site/TigerGraph-Devcation-Hack-N-Solve-2026-32ec2cb129c081e59d8ec16ab55dc23e'
+                      : 'https://drive.google.com/file/d/101fNFPoXQBswM95OcOrS-fOunYz9ej5k/view?usp=sharing'
+                  }
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-2 mb-4 text-xs font-medium rounded-md border border-white/10 text-white/80 hover:text-white hover:bg-white/10 transition"
+                >
+                  Resources 🔗
+                </a>
+              )}
+
               {/* Tags */}
               <div className="flex flex-wrap gap-2">
                 {track.tags.map(tag => (
