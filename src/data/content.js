@@ -119,7 +119,7 @@ export const TIMELINE = [
   { month: 'MAR', days: '23-30', event: 'Talks, workshops, networking, team formation', status: 'upcoming' },
   { month: 'APR', days: '1-4', event: 'Building Period\nSelection for mentorship round', status: 'upcoming' },
   { month: 'APR', days: '5-7', event: 'Mentorship & Feedback\n(Elimination Round)', status: 'upcoming' },
-  { month: 'APR', days: '09', event: 'Finalists Announced', status: 'upcoming' },
+  { month: 'APR', days: '10', event: 'Finalists Announced', status: 'upcoming' },
   { month: 'APR', days: '12', event: 'Grand Finale at IITD', status: 'upcoming' },
 ]
 

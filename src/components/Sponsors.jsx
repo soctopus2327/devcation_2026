@@ -79,7 +79,7 @@ export default function Sponsors() {
             href="mailto:gdsc@igdtuw.ac.in"
             className="text-gdg-blue text-sm font-medium hover:underline"
           >
-            gdsc@igdtuw.ac.in →
+            dscigdtuw@gmail.com →
           </a>
         </motion.div>
       </div>
