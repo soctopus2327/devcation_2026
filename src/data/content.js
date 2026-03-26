@@ -107,7 +107,7 @@ export const PRIZES = [
   {
     place: '1st',
     label: 'Best Duality Track Prize',
-    amount: '6,000',
+    amount: '10,000',
     perks: ['Certificate', 'Swag Kit', 'Goodies'],
     color: '#c742f4',
     glow: 'rgba(66, 133, 244, 0.3)',
